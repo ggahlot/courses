@@ -1,0 +1,16 @@
+/workspace/ItsmSuite/ItsmSuite.Infrastructure/bin/Debug/net8.0/ItsmSuite.Infrastructure.deps.json
+/workspace/ItsmSuite/ItsmSuite.Infrastructure/bin/Debug/net8.0/ItsmSuite.Infrastructure.dll
+/workspace/ItsmSuite/ItsmSuite.Infrastructure/bin/Debug/net8.0/ItsmSuite.Infrastructure.pdb
+/workspace/ItsmSuite/ItsmSuite.Infrastructure/bin/Debug/net8.0/ItsmSuite.Core.dll
+/workspace/ItsmSuite/ItsmSuite.Infrastructure/bin/Debug/net8.0/ItsmSuite.Core.pdb
+/workspace/ItsmSuite/ItsmSuite.Infrastructure/obj/Debug/net8.0/ItsmSuite.Infrastructure.csproj.AssemblyReference.cache
+/workspace/ItsmSuite/ItsmSuite.Infrastructure/obj/Debug/net8.0/ItsmSuite.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/ItsmSuite/ItsmSuite.Infrastructure/obj/Debug/net8.0/ItsmSuite.Infrastructure.AssemblyInfoInputs.cache
+/workspace/ItsmSuite/ItsmSuite.Infrastructure/obj/Debug/net8.0/ItsmSuite.Infrastructure.AssemblyInfo.cs
+/workspace/ItsmSuite/ItsmSuite.Infrastructure/obj/Debug/net8.0/ItsmSuite.Infrastructure.csproj.CoreCompileInputs.cache
+/workspace/ItsmSuite/ItsmSuite.Infrastructure/obj/Debug/net8.0/ItsmSuite.Infrastructure.sourcelink.json
+/workspace/ItsmSuite/ItsmSuite.Infrastructure/obj/Debug/net8.0/ItsmSuit.35C97947.Up2Date
+/workspace/ItsmSuite/ItsmSuite.Infrastructure/obj/Debug/net8.0/ItsmSuite.Infrastructure.dll
+/workspace/ItsmSuite/ItsmSuite.Infrastructure/obj/Debug/net8.0/refint/ItsmSuite.Infrastructure.dll
+/workspace/ItsmSuite/ItsmSuite.Infrastructure/obj/Debug/net8.0/ItsmSuite.Infrastructure.pdb
+/workspace/ItsmSuite/ItsmSuite.Infrastructure/obj/Debug/net8.0/ref/ItsmSuite.Infrastructure.dll
